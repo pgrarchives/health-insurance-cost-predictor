@@ -1,3 +1,24 @@
+# Health Insurance Cost Predictor | Applied Machine Learning
+
+Educational Streamlit application that demonstrates inference using age-segmented regression models and feature preprocessing.
+
+## Architecture
+
+User inputs → categorical encoding and risk-score preprocessing → feature scaling → model selection → predicted cost.
+
+- Age 25 and below: linear regression model.
+- Above 25: XGBoost model.
+
+## Local setup
+
+Install the pinned dependencies using `pip install -r requirements.txt`, then start the app with `streamlit run main.py`. The existing model/scaler artifacts are in `artifacts/`.
+
+## Model limitations
+
+This is an educational demonstration, not a real insurance quote or eligibility tool. Training data provenance, evaluation metrics and fairness have not been independently verified. Use synthetic inputs and never submit sensitive personal data to a demo. Test preprocessing and model selection before deployment.
+
+## Original project walkthrough
+
 # Health Insurance Cost Predictor
 
 [https://healthcarepremium.streamlit.app](https://healthcarepremium.streamlit.app/)
